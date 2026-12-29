@@ -199,4 +199,4 @@ B.Tech Artificial Intelligence and Data Science
 Interested in Data Analytics, Artificial Intelligence, Machine Learning and Business Intelligence.
 
 - GitHub: [fasalulfidhapp](https://github.com/fasalulfidhapp)
-- LinkedIn: [Fasalul Fidha P P](https://www.linkedin.com/in/fasalulfidhapp)
+- LinkedIn: [Fasalul Fidha P P](https://www.linkedin.com/in/fasalulfidha/)
